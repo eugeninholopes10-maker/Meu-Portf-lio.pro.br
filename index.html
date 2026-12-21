@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eugênio Lopes | Desenvolvedor Web Front-End</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <a href="#inicio" class="logo">Eugênio<span>.dev</span></a>
+    <nav id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero-content reveal">
+      <div class="hero-badge"><span></span> Disponível para novos projetos</div>
+      <h1>Olá, eu sou <span>Eugênio Lopes</span></h1>
+      <div class="typing-text">Eu crio <span id="typing"></span></div>
+      <p>Desenvolvedor Web Front-End focado em transformar ideias em sites rápidos, modernos, responsivos e feitos para gerar resultados reais para o seu negócio.</p>
+      <div class="hero-buttons">
+        <a href="#projetos" class="btn btn-primary">Ver Meus Projetos</a>
+        <a href="#contato" class="btn btn-outline">Falar Comigo</a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrapper reveal">
+      <div class="hero-image-card">
+        <img src="./imagens/WhatsApp Image 2026-12-21 at 19.34.55.jpeg" alt="Foto de Eugênio Lopes">
+      </div>
+      <div class="floating-tag tag-1">💻 HTML • CSS • JS</div>
+      <div class="floating-tag tag-2">⚡ Sites Responsivos</div>
+    </div>
+  </section>
+
+  <!-- Sobre Section -->
+  <section id="sobre">
+    <div class="section-header reveal">
+      <span>Quem sou eu</span>
+      <h2>Sobre o Meu Trabalho</h2>
+      <p>Conheça um pouco da minha trajetória na área de tecnologia e desenvolvimento web.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <img src="./imagens/WhatsApp Image 2026-12-21 at 19.36.10.jpeg" alt="Eugênio Lopes - Desenvolvedor Web">
+      </div>
+
+      <div class="about-content reveal">
+        <h3>Foco em qualidade, design moderno e performance</h3>
+        <p>Tenho 20 anos, sou estudante de Tecnologia da Informação e Programação na Estácio Goiás e atuo como desenvolvedor web freelancer em Terezópolis de Goiás e região.</p>
+        <p>Meu objetivo é ajudar empresas, profissionais liberais e marcas a terem uma presença digital forte por meio de sites, landing pages e aplicações web construídas com código limpo, design dark mode moderno e excelente experiência tanto no celular quanto no computador.</p>
+
+        <div class="skills-list">
+          <div class="skill-pill">HTML5 Semântico</div>
+          <div class="skill-pill">CSS3 Moderno</div>
+          <div class="skill-pill">JavaScript (ES6+)</div>
+          <div class="skill-pill">Design Responsivo</div>
+          <div class="skill-pill">Landing Pages</div>
+          <div class="skill-pill">Git & GitHub Pages</div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <h4>5+</h4>
+            <p>Projetos Criados</p>
+          </div>
+          <div class="stat-item">
+            <h4>100%</h4>
+            <p>Responsivo</p>
+          </div>
+          <div class="stat-item">
+            <h4>2-3h</h4>
+            <p>Estudo Diário</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projetos Section -->
+  <section id="projetos">
+    <div class="section-header reveal">
+      <span>Portfólio</span>
+      <h2>Meus Projetos</h2>
+      <p>Alguns dos sites, landing pages e aplicações web que desenvolvi.</p>
+    </div>
+
+    <div class="filter-buttons reveal">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="landing">Landing Pages</button>
+      <button class="filter-btn" data-filter="app">Aplicações Web</button>
+      <button class="filter-btn" data-filter="comercial">Sites Comerciais</button>
+    </div>
+
+    <div class="projects-grid">
+      <!-- BarberPrime -->
+      <article class="project-card reveal" data-category="app" data-title="BarberPrime" data-desc="Aplicação web completa para barbearia com sistema de agendamento de horários, catálogo de serviços e e-commerce integrado. Interface dark mode moderna, responsiva e publicada no GitHub Pages." data-tech="HTML5, CSS3, JavaScript">
+        <div class="project-thumb">💈</div>
+        <div class="project-body">
+          <span class="project-cat">Aplicação Web</span>
+          <h3>BarberPrime</h3>
+          <p>Site para barbearia com agendamento online, catálogo de serviços e loja integrada.</p>
+          <div class="project-footer">
+            <span class="project-link">Ver detalhes →</span>
+            <span class="project-tech">HTML • CSS • JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Velocità Auto & Moto -->
+      <article class="project-card reveal" data-category="app" data-title="Velocità Auto & Moto" data-desc="Catálogo digital interativo para venda de carros e motos, com cards detalhados, visualização rápida de especificações e design focado em conversão." data-tech="HTML5, CSS3, JavaScript">
+        <div class="project-thumb">🏍️</div>
+        <div class="project-body">
+          <span class="project-cat">Aplicação Web</span>
+          <h3>Velocità Auto & Moto</h3>
+          <p>Catálogo digital interativo para exibição e venda de veículos automotores.</p>
+          <div class="project-footer">
+            <span class="project-link">Ver detalhes →</span>
+            <span class="project-tech">HTML • CSS • JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Pizza Fit -->
+      <article class="project-card reveal" data-category="comercial" data-title="Pizza Fit" data-desc="Site comercial e landing page para pizzaria com foco em opções saudáveis. Cardápio interativo, layout responsivo e chamadas diretas para pedidos." data-tech="HTML5, CSS3, JavaScript">
+        <div class="project-thumb">🍕</div>
+        <div class="project-body">
+          <span class="project-cat">Site Comercial</span>
+          <h3>Pizza Fit</h3>
+          <p>Landing page e cardápio digital para pizzaria com layout atrativo e responsivo.</p>
+          <div class="project-footer">
+            <span class="project-link">Ver detalhes →</span>
+            <span class="project-tech">HTML • CSS • JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Max Silva Fisioterapia -->
+      <article class="project-card reveal" data-category="comercial" data-title="Max Silva - Fisioterapia" data-desc="Site profissional desenvolvido para o fisioterapeuta Max Silva, apresentando especialidades, benefícios do tratamento e contato direto para agendamentos." data-tech="HTML5, CSS3, JavaScript">
+        <div class="project-thumb">🩺</div>
+        <div class="project-body">
+          <span class="project-cat">Site Comercial</span>
+          <h3>Max Silva Fisioterapia</h3>
+          <p>Site institucional profissional para apresentação de serviços e captação de pacientes.</p>
+          <div class="project-footer">
+            <span class="project-link">Ver detalhes →</span>
+            <span class="project-tech">HTML • CSS • JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Paulo Vinícius Futebol -->
+      <article class="project-card reveal" data-category="landing" data-title="Paulo Vinícius - Landing Page" data-desc="Landing page promocional de futebol desenvolvida para Paulo Vinícius, com visual dinâmico, foco em engajamento e excelente exibição em smartphones." data-tech="HTML5, CSS3, JavaScript">
+        <div class="project-thumb">⚽</div>
+        <div class="project-body">
+          <span class="project-cat">Landing Page</span>
+          <h3>Paulo Vinícius Futebol</h3>
+          <p>Landing page promocional esportiva com design moderno e alta taxa de conversão.</p>
+          <div class="project-footer">
+            <span class="project-link">Ver detalhes →</span>
+            <span class="project-tech">HTML • CSS • JS</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Serviços Section -->
+  <section id="servicos">
+    <div class="section-header reveal">
+      <span>O que eu faço</span>
+      <h2>Serviços</h2>
+      <p>Soluções digitais sob medida para colocar o seu negócio ou projeto online.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🚀</div>
+        <h3>Landing Pages</h3>
+        <p>Páginas focadas em vendas, divulgação de serviços, eventos ou produtos digitais, otimizadas para converter visitantes em clientes.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">💼</div>
+        <h3>Sites Institucionais</h3>
+        <p>Sites completos para empresas, clínicas, profissionais autônomos e comércios locais transmitirem autoridade na internet.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📱</div>
+        <h3>Design Responsivo</h3>
+        <p>Todo projeto é adaptado para funcionar perfeitamente em celulares, tablets e computadores com carregamento rápido.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato Section -->
+  <section id="contato">
+    <div class="contact-box reveal">
+      <h2>Vamos criar o seu projeto?</h2>
+      <p>Se você precisa de um site profissional, uma landing page ou quer tirar uma ideia do papel, entre em contato comigo pelas redes abaixo.</p>
+      <div class="contact-links">
+        <a href="https://wa.me/5562999999999" target="_blank" class="btn btn-primary">💬 Chamar no WhatsApp</a>
+        <a href="https://instagram.com/eugeninholopes728" target="_blank" class="btn btn-outline">📸 @eugeninholopes728</a>
+        <a href="https://github.com/eugeninholopes10-maker" target="_blank" class="btn btn-outline">💻 GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> Eugênio Lopes. Desenvolvido com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <!-- Modal de Projeto -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <h3 id="modalTitle">Título do Projeto</h3>
+      <p id="modalDesc">Descrição do projeto.</p>
+      <span class="modal-tech" id="modalTech">Tecnologias</span>
+      <br>
+      <a href="#contato" class="btn btn-primary" id="modalContactBtn">Quero um projeto parecido</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
